@@ -1,0 +1,25 @@
+Quick-Money-/
+├── app.py                          # Main Flask application with all routes
+├── requirements.txt                # Dependencies (Flask, SQLAlchemy)
+├── .env.example                    # Environment configuration template
+├── .gitignore                      # Git ignore rules
+├── README.md                       # Complete documentation
+└── templates/
+    ├── base.html                   # Base template with styling
+    ├── dashboard.html              # Investment dashboard
+    ├── create_investment.html      # Create investment form
+    ├── calculator.html             # Compound interest calculator
+    └── investment_link.html        # Shareable investment link
+# Clone the repository
+git clone https://github.com/BRUXX582/Quick-Money-.git
+cd Quick-Money-
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the app
+python app.py
